@@ -37,4 +37,8 @@ If a session is interrupted, choose **File → Recover Unsaved Score…** and sa
 
 ## Verify the download
 
+The [build 39 release](https://github.com/rblihovde/ScoreBoard/releases/tag/v1.0.1) has the following SHA-256 digest for the DMG.
+
+`143d0ad5343cf062f8facfe8bea6e6819759435b1bbe91b34e231f0db3fdf816`
+
 With both files in the same folder, open Terminal there and run `shasum -a 256 -c ScoreBoard-1.0.1-39-arm64.dmg.sha256`. The result should say `OK`. If verification fails or macOS cannot verify the developer, stop and report the error. Leave Gatekeeper enabled.
